@@ -49,6 +49,9 @@
 				<ul class="menu">
 					<li><a href="<?php echo esc_url( get_the_permalink( '9231' ) ); ?>">Terms of use</a></li>
 					<li><a href="<?php echo esc_url( get_privacy_policy_url() ); ?>">Privacy Policy</a></li>
+					<li></li>
+					<li>REGON: 525139651</li>
+					<li>NIP: 5252953854</li>
 				</ul>
 			</div>
 		</div>
